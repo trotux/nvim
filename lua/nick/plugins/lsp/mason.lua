@@ -28,18 +28,15 @@ return {
 			-- list of servers for mason to install
 			ensure_installed = {
 				"clangd",
-				"cmake",
 			},
 		})
 
 		mason_tool_installer.setup({
 			ensure_installed = {
 				"clang-format",
-				"cmakelang",
-				"cmakelint",
---				"prettier", -- prettier formatter
+                "neocmakelsp",
 				"stylua", -- lua formatter
-				"isort", -- python formatter
+    			"isort", -- python formatter
 				"black", -- python formatter
 				"pylint",
 			},
