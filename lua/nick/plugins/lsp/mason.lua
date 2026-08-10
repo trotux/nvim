@@ -37,7 +37,7 @@ return {
 				"clang-format",
 				"cmakelang",
 				"cmakelint",
---				"prettier", -- prettier formatter
+				"prettier", -- prettier formatter
 				"stylua", -- lua formatter
 				"isort", -- python formatter
 				"black", -- python formatter
